@@ -1,4 +1,4 @@
-# 🕵️‍♂️ Research Bot - AI Market Analyst
+# 🕵️‍♂️ Research Bot 
 
 ![n8n](https://img.shields.io/badge/Built_With-n8n-orange?style=for-the-badge)
 ![SerpApi](https://img.shields.io/badge/Search-SerpApi-black?style=for-the-badge)
